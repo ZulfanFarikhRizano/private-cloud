@@ -1,0 +1,12 @@
+.audit-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.audit-result {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 4px;
+    display: none;
+}

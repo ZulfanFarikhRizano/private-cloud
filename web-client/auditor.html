@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auditor Panel - Blockchain Verification</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/auditor.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Audit Ledger & Blockchain</h1>
+            <button onclick="logout()">Logout</button>
+        </header>
+        <main>
+            <div class="audit-card">
+                <h3>Verifikasi Integritas Chain</h3>
+                <button id="btnVerify" onclick="verifyChain()">Jalankan Verifikasi Audit</button>
+                <div id="auditStatus" class="audit-result"></div>
+            </div>
+        </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auditor.js"></script>
+</body>
+</html>
